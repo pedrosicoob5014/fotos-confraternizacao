@@ -1,3 +1,3 @@
-# Confraternização 2026
+# Confraternização ADM 2026
 
-Fotos da cabine de fotos (Área Administrativa · Sicoob). Publicado automaticamente pela cabine.
+Fotos da cabine de fotos (Área Administrativa · Sicoob Unicidades). Publicado automaticamente pela cabine.
