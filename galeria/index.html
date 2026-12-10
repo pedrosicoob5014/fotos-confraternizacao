@@ -1,0 +1,12 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Confraternização 2026 — Todas as fotos</title><link rel="stylesheet" href="../site/estilo.css"></head><body>
+<h1>Confraternização 2026</h1><p class="sub">Área Administrativa</p>
+<p class="hint" style="margin:0 0 10px">Toque em uma foto para abrir e baixar.</p><div class="grid" id="g"></div>
+<script>
+fetch('../fotos.json?t='+Date.now()).then(function(r){return r.json()}).then(function(list){var g=document.getElementById('g');
+ if(!list.length){g.outerHTML='<p class="hint">Nenhuma foto ainda.</p>';return}
+ list.forEach(function(p){var a=document.createElement('a');a.href='../f/'+p.id+'/';if(p.o==='h')a.className='h';
+  a.innerHTML='<img loading="lazy" src="../miniaturas/'+p.id+'.jpg" onerror="this.onerror=null;this.src=\'../fotos/'+p.id+'.jpg\'" alt=""><span>'+p.id+'</span>';g.appendChild(a)});
+}).catch(function(){document.getElementById('g').outerHTML='<p class="hint">Não foi possível carregar a galeria.</p>'});
+</script>
+<footer>Confraternização · Área Administrativa</footer></body></html>
